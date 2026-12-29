@@ -1,0 +1,12 @@
+{
+  "closed46": {
+    "linear_probe": 0.11328125,
+    "lda_centroid": 0.1171875,
+    "random_forest": 0.0859375
+  },
+  "channels": [
+    "1717",
+    "3216",
+    "1209"
+  ]
+}

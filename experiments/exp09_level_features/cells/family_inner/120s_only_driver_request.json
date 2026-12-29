@@ -1,0 +1,55 @@
+{
+  "closed46": {
+    "linear_probe": 0.07303370786516854,
+    "lda_centroid": 0.08426966292134831,
+    "random_forest": 0.05056179775280899
+  },
+  "partitions": [
+    {
+      "partition": 1,
+      "linear_probe": 0.07971014492753623,
+      "lda_centroid": 0.10869565217391304,
+      "random_forest": 0.06521739130434782,
+      "window_auroc": 0.4528985507246377,
+      "driver_auroc": 0.41944444444444445
+    },
+    {
+      "partition": 2,
+      "linear_probe": 0.07692307692307693,
+      "lda_centroid": 0.06993006993006994,
+      "random_forest": 0.08391608391608392,
+      "window_auroc": 0.46153846153846156,
+      "driver_auroc": 0.48611111111111116
+    },
+    {
+      "partition": 3,
+      "linear_probe": 0.09285714285714286,
+      "lda_centroid": 0.08571428571428572,
+      "random_forest": 0.05,
+      "window_auroc": 0.4917293233082706,
+      "driver_auroc": 0.4527777777777778
+    },
+    {
+      "partition": 4,
+      "linear_probe": 0.05755395683453238,
+      "lda_centroid": 0.06474820143884892,
+      "random_forest": 0.07913669064748201,
+      "window_auroc": 0.5150341265449179,
+      "driver_auroc": 0.4805555555555556
+    },
+    {
+      "partition": 5,
+      "linear_probe": 0.08759124087591241,
+      "lda_centroid": 0.0948905109489051,
+      "random_forest": 0.10218978102189781,
+      "window_auroc": 0.5198504539789923,
+      "driver_auroc": 0.5611111111111111
+    }
+  ],
+  "channels": [
+    "91",
+    "512",
+    "7319",
+    "187"
+  ]
+}

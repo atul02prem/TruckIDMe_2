@@ -101,7 +101,9 @@ def earliest_fraction(index: np.ndarray, drivers: np.ndarray,
 
 
 def lda_predictions(features: np.ndarray, drivers: np.ndarray,
-                    train: np.ndarray, test: np.ndarray) -> np.ndarray:
+                    train: np.ndarray, test: np.ndarray,
+                    pca_seed: int = 0, svd_solver: str = "auto",
+                    n_components: int = LDA_PCA) -> np.ndarray:
     """LDA + nearest-centroid predictions, as exp04's `lda_centroid` read-out.
 
     Args:
@@ -109,6 +111,10 @@ def lda_predictions(features: np.ndarray, drivers: np.ndarray,
         drivers: driver id per window.
         train: training positions.
         test: test positions.
+        pca_seed: seed of the randomised PCA. `src.models.readouts`, which
+            produced the headline, uses 42.
+        svd_solver: "full" gives the exact, seed-free PCA.
+        n_components: principal components kept before LDA (exp25: 300).
 
     Returns:
         Predicted driver id per test window.
@@ -116,8 +122,9 @@ def lda_predictions(features: np.ndarray, drivers: np.ndarray,
     scaler = StandardScaler().fit(features[train])
     x_train, x_test = scaler.transform(features[train]), \
         scaler.transform(features[test])
-    pca = PCA(n_components=min(LDA_PCA, len(train) - 1, x_train.shape[1]),
-              random_state=0).fit(x_train)
+    pca = PCA(n_components=min(n_components, len(train) - 1,
+                               x_train.shape[1]),
+              random_state=pca_seed, svd_solver=svd_solver).fit(x_train)
     lda = LinearDiscriminantAnalysis().fit(pca.transform(x_train),
                                            drivers[train])
     z_train = lda.transform(pca.transform(x_train))

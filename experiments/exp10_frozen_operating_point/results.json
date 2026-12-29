@@ -1,0 +1,99 @@
+{
+  "partitions": [
+    {
+      "auroc": 0.7583333333333334,
+      "aupr": 0.45109668109668105,
+      "eer": 0.3805555555555556,
+      "honest": {
+        "enrolled_accepted": 0.9166666666666666,
+        "strangers_accepted": 0.7
+      },
+      "test_calibrated": {
+        "enrolled_accepted": 0.9444444444444444,
+        "strangers_accepted": 0.8
+      }
+    },
+    {
+      "auroc": 0.6111111111111112,
+      "aupr": 0.35038230739450255,
+      "eer": 0.36666666666666664,
+      "honest": {
+        "enrolled_accepted": 0.9166666666666666,
+        "strangers_accepted": 0.9
+      },
+      "test_calibrated": {
+        "enrolled_accepted": 0.9444444444444444,
+        "strangers_accepted": 0.9
+      }
+    },
+    {
+      "auroc": 0.7888888888888889,
+      "aupr": 0.5423888766032728,
+      "eer": 0.3027777777777778,
+      "honest": {
+        "enrolled_accepted": 0.8888888888888888,
+        "strangers_accepted": 0.8
+      },
+      "test_calibrated": {
+        "enrolled_accepted": 0.9444444444444444,
+        "strangers_accepted": 0.8
+      }
+    },
+    {
+      "auroc": 0.6611111111111111,
+      "aupr": 0.4402924346453758,
+      "eer": 0.3527777777777778,
+      "honest": {
+        "enrolled_accepted": 0.9444444444444444,
+        "strangers_accepted": 0.7
+      },
+      "test_calibrated": {
+        "enrolled_accepted": 0.9444444444444444,
+        "strangers_accepted": 0.7
+      }
+    },
+    {
+      "auroc": 0.7666666666666666,
+      "aupr": 0.5036399432228159,
+      "eer": 0.28888888888888886,
+      "honest": {
+        "enrolled_accepted": 1.0,
+        "strangers_accepted": 0.9
+      },
+      "test_calibrated": {
+        "enrolled_accepted": 0.9444444444444444,
+        "strangers_accepted": 0.7
+      }
+    }
+  ],
+  "summary": {
+    "auroc": [
+      0.7172222222222222,
+      0.0688171669653423
+    ],
+    "aupr": [
+      0.45756004859252963,
+      0.06503276185114722
+    ],
+    "eer": [
+      0.3383333333333334,
+      0.036064071926927746
+    ],
+    "honest.enrolled_accepted": [
+      0.9333333333333333,
+      0.03767961101736262
+    ],
+    "honest.strangers_accepted": [
+      0.8000000000000002,
+      0.08944271909999162
+    ],
+    "test_calibrated.enrolled_accepted": [
+      0.9444444444444444,
+      0.0
+    ],
+    "test_calibrated.strangers_accepted": [
+      0.78,
+      0.07483314773547886
+    ]
+  }
+}

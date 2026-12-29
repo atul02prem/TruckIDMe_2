@@ -1,0 +1,102 @@
+{
+  "gaps_pp": {
+    "only_driver_request_vs_random": [
+      0.72,
+      0.05,
+      1.82,
+      0.79
+    ],
+    "cost_drop_driver_request": [
+      0.29,
+      0.73,
+      3.72,
+      1.69
+    ],
+    "only_engine_response_vs_random": [
+      11.37,
+      14.49,
+      12.07,
+      15.51
+    ],
+    "cost_drop_engine_response": [
+      14.76,
+      21.46,
+      21.07,
+      24.16
+    ],
+    "only_engine_condition_vs_random": [
+      6.19,
+      7.66,
+      5.37,
+      7.98
+    ],
+    "cost_drop_engine_condition": [
+      0.87,
+      0.24,
+      0.0,
+      0.56
+    ],
+    "only_driveline_vs_random": [
+      -6.51,
+      -5.41,
+      -7.77,
+      -11.57
+    ],
+    "cost_drop_driveline": [
+      -0.58,
+      -1.22,
+      -1.24,
+      -3.93
+    ],
+    "only_vehicle_motion_vs_random": [
+      0.26,
+      -0.39,
+      -2.48,
+      -3.82
+    ],
+    "cost_drop_vehicle_motion": [
+      -2.46,
+      0.49,
+      -2.89,
+      0.0
+    ],
+    "only_aftertreatment_state_vs_random": [
+      6.51,
+      8.15,
+      8.51,
+      9.44
+    ],
+    "cost_drop_aftertreatment_state": [
+      3.33,
+      6.34,
+      8.26,
+      5.62
+    ],
+    "only_air_brake_supply_vs_random": [
+      -0.87,
+      -0.68,
+      -2.31,
+      -2.02
+    ],
+    "cost_drop_air_brake_supply": [
+      0.29,
+      0.49,
+      0.41,
+      1.69
+    ],
+    "only_state_vs_random": [
+      12.68,
+      17.9,
+      12.81,
+      20.22
+    ],
+    "cost_drop_state": [
+      7.67,
+      5.85,
+      8.68,
+      6.18
+    ]
+  },
+  "A_driving_supported": false,
+  "B_day_supported": true
+}

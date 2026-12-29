@@ -1,0 +1,20 @@
+annotated-doc==0.0.7
+annotated-types==0.8.0
+hf-xet==1.8.2
+huggingface_hub==2.8.0
+kernels==0.19.3
+markdown-it-py==4.4.0
+mdurl==0.1.2
+momentfm @ git+https://github.com/moment-timeseries-foundation-model/moment@38f7310ad594100747ca2a8357e9c7ca7d323e0e
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+regex==2026.12.19
+rich==15.0.0
+saturn @ git+https://github.com/Forgis-Labs/Saturn@ec8bcd53733269be8572d021abebbb129415add5
+shellingham==1.5.4
+tokenizers==0.23.3
+tomlkit==0.15.3
+transformers==5.27.1
+typer==0.29.5
+typing-inspection==0.4.5
