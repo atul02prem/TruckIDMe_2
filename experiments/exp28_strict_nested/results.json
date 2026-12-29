@@ -1,0 +1,417 @@
+{
+  "folds": [
+    {
+      "config": {
+        "input": "A",
+        "window_bins": 896,
+        "sizes": [
+          256,
+          512,
+          768,
+          1024
+        ],
+        "block": 0,
+        "token": "mean_token",
+        "pca": 300,
+        "readout": "pca_lda"
+      },
+      "describe": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+      "history": [
+        {
+          "pass": 1,
+          "stage": "1 input",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "2 window",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "3 view",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": true
+        },
+        {
+          "pass": 1,
+          "stage": "4 block x token",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5 read-out",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5b PCA size",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": true
+        },
+        {
+          "pass": 2,
+          "stage": "1 input",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "2 window",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "3 view",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "4 block x token",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "5 read-out",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "5b PCA size",
+          "from": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 256/512/768/1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        }
+      ],
+      "converged": true
+    },
+    {
+      "config": {
+        "input": "B",
+        "window_bins": 896,
+        "sizes": [
+          512
+        ],
+        "block": 0,
+        "token": "mean_token",
+        "pca": 300,
+        "readout": "pca_lda"
+      },
+      "describe": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+      "history": [
+        {
+          "pass": 1,
+          "stage": "1 input",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": true
+        },
+        {
+          "pass": 1,
+          "stage": "2 window",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "3 view",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "4 block x token",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5 read-out",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5b PCA size",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": true
+        },
+        {
+          "pass": 2,
+          "stage": "1 input",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "2 window",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "3 view",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "4 block x token",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "5 read-out",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "5b PCA size",
+          "from": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "B \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        }
+      ],
+      "converged": true
+    },
+    {
+      "config": {
+        "input": "A",
+        "window_bins": 896,
+        "sizes": [
+          512
+        ],
+        "block": 0,
+        "token": "mean_token",
+        "pca": 200,
+        "readout": "pca_lda"
+      },
+      "describe": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+      "history": [
+        {
+          "pass": 1,
+          "stage": "1 input",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "2 window",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "3 view",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "4 block x token",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5 read-out",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5b PCA size",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        }
+      ],
+      "converged": true
+    },
+    {
+      "config": {
+        "input": "A",
+        "window_bins": 896,
+        "sizes": [
+          1024
+        ],
+        "block": 0,
+        "token": "mean_token",
+        "pca": 300,
+        "readout": "pca_lda"
+      },
+      "describe": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+      "history": [
+        {
+          "pass": 1,
+          "stage": "1 input",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "2 window",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "3 view",
+          "from": "A \u00b7 89.6 s \u00b7 512 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": true
+        },
+        {
+          "pass": 1,
+          "stage": "4 block x token",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5 read-out",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 1,
+          "stage": "5b PCA size",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 200 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": true
+        },
+        {
+          "pass": 2,
+          "stage": "1 input",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "2 window",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "3 view",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "4 block x token",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "5 read-out",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        },
+        {
+          "pass": 2,
+          "stage": "5b PCA size",
+          "from": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "to": "A \u00b7 89.6 s \u00b7 1024 \u00b7 block 1 mean_token \u00b7 PCA 300 + LDA",
+          "changed": false
+        }
+      ],
+      "converged": true
+    }
+  ],
+  "nested": {
+    "accuracy": 0.503886925795053,
+    "interval": [
+      0.44584038296867157,
+      0.5593238642603506
+    ],
+    "quarters": [
+      0.45224719101123595,
+      0.5795454545454546,
+      0.45014245014245013,
+      0.5337078651685393
+    ],
+    "auroc": 0.6895833333333333,
+    "auroc_sd": 0.06624213789826935,
+    "admitted": 0.22222222222222224,
+    "both": 0.19999999999999998
+  },
+  "pooled": {
+    "accuracy": 0.5342756183745583,
+    "interval": [
+      0.47692088382038494,
+      0.5894149536932459
+    ],
+    "quarters": [
+      0.45224719101123595,
+      0.6221590909090909,
+      0.5213675213675214,
+      0.5421348314606742
+    ],
+    "auroc": 0.7019444444444444,
+    "auroc_sd": 0.0737399292140549,
+    "admitted": 0.27083333333333337,
+    "both": 0.2541666666666667
+  },
+  "pooled_config": {
+    "input": "A",
+    "window_bins": 896,
+    "sizes": [
+      256,
+      512,
+      768,
+      1024
+    ],
+    "block": 0,
+    "token": "mean_token",
+    "pca": 300,
+    "readout": "pca_lda"
+  }
+}
