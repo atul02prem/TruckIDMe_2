@@ -6,6 +6,33 @@ on trust. Newest first within each section.
 
 ---
 
+## S8 — Every exclusion re-measured; the thermal attribution measured
+
+**2026-12-29.** `QC/verify_exclusions.py` re-measures the basis of all 57 exclusions (4 drivers,
+53 SPNs in three lists) from `data/raw_data/`, sharing no code with earlier QC
+(`outputs/reports/exclusions_audit.md`). 50 are corroborated 🟢. G1S04 is ⚪: excluded upstream
+by ORNL, with no file to measure. The rest are all in the thermal family 1d: 5 🟡 and 1 🔴
+(SPN 168, battery potential).
+
+The owed thermal attribution (`experiments/exp31_thermal_attribution/`): adding group 1c back
+lifts frozen Mantis from **53.4% to 92.6%** and strengthens the trip link. Group 1d costs Mantis
+nothing (+0.2) but adds 17–22 points to the classical models. **No exclusion changes.** What
+changes is the stated basis: 1c is now measured, not inferred; 1d is supported empirically for
+level-reading models and by mechanism for 10 of its 16 members. SPN 168 rests on window η² 0.83
+plus physics.
+
+**Two measurement lessons**, recorded because both nearly produced false 🔴s:
+- A gap measure must count the silence **before the first sample**. SPN 3226 starts 4–11 minutes
+  into most drives, while the NOx sensor warms up.
+- J1939 "not available" is **all ones for the field's width** (`11` for 2 bits, `11111` for SPN
+  3232's 5 bits), not one fixed code.
+
+**Still open:** the exclusions are defined in three places (`config.EXCLUDE_SPNS`,
+`build_tensors.EXCLUDED_SPNS`, exp17 `GATE_EXCLUDED`). The audit now reconciles them on every
+run, but a single source with a reason code per SPN would be safer.
+
+---
+
 ## S7 — SPN 3226 excluded from the 10 Hz grid; one method per channel for all drivers
 
 **Decided by the user, 2026-12-25, after exp17's first gate run.**

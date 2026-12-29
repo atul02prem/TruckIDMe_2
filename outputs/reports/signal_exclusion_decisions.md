@@ -1,3 +1,11 @@
+> **⚑ Update 2026-12-29: Part 5's Experiment 2 has been run (`experiments/exp31_thermal_attribution/`),
+> and every exclusion was re-measured from raw data (`outputs/reports/exclusions_audit.md`).**
+> Group 1c alone lifts frozen Mantis from 53.4% to 92.6% (temperature link 0.302 → 0.205), so most of
+> the 74% → 29% collapse was 1c. Group 1d costs Mantis nothing (+0.2) but lifts the classical models
+> by 17–22 points, so its exclusion is empirically supported for level-reading models. The 1d
+> mechanism re-measured mixed: 10 of 16 🟢, 5 🟡, and SPN 168 🔴 (no temperature or warm-up link;
+> it rests on window η² 0.83 plus physics).
+
 # Signal exclusion — the decision artifact
 
 **Result: 40 → 49 exclusions. Model channels 62 → 53. Nothing is re-introduced.**
