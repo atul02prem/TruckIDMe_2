@@ -6,6 +6,27 @@ on trust. Newest first within each section.
 
 ---
 
+## S7 — SPN 3226 excluded from the 10 Hz grid; one method per channel for all drivers
+
+**Decided by the user, 2026-12-25, after exp17's first gate run.**
+
+**SPN 3226 (Aftertreatment 1 Outlet NOx 1) is excluded.** It failed the gate's
+power-below-1 Hz check (median driver 0.857, limit 0.98; 57% of drivers fail). The
+sensor is silent for long stretches, median longest gap 368 s and up to 691 s, with 13%
+of each drive's bins empty. NOx sensors of this kind switch on only once the exhaust is
+hot, so the silence tracks engine warm-up: a trip condition, the confound exp11 to exp16
+found. Mantis cannot take a missing-value mask, so every option would invent the gap.
+The grid has 49 channels.
+
+**Each channel's resampling method is chosen once, for every driver.** The first gate run
+chose it per driver from that driver's modal rate. SPN 5052, whose rate depends on
+transmission state, was averaged for 40 drivers and interpolated for 6. The rate that
+decides is now the median over drivers of each driver's modal rate.
+
+Evidence: `experiments/exp17_grid_10hz/results.md`.
+
+---
+
 ## S6 — Resampling stays `np.interp`: bin averaging tested and not adopted
 
 **The question.** `np.interp` point-samples each channel onto the 512-point grid,
@@ -97,6 +118,66 @@ sample interval regardless of the resampling method.
 Evidence: `outputs/reports/aggregation_validity_50ch.md` (step channels),
 `outputs/reports/resampling_distortion.md` (continuous channels),
 `outputs/reports/sampling_rate_all_drivers.md` (native rates).
+
+---
+
+## S4 — Two alternative input schemes considered and rejected, with the measurements
+
+Both arose from the same correct instinct: the coupling of a fixed window *duration*
+to a fixed 512 *points* is arbitrary, and worth questioning. Both are rejected on
+measurement rather than on effort.
+
+### Native-rate chunking instead of resampling
+
+**The idea:** feed 512 *consecutive raw samples* per chunk rather than 512 points
+resampled from a fixed duration, so no value is ever interpolated.
+
+**Why not.** First, 512 native samples covers a different *duration* per channel —
+10.2 s for the 50 Hz pedal, 51 s for 10 Hz gear, **8.5 minutes** for 1 Hz brake air
+pressure. At the same tensor row those channels describe different parts of the
+drive, which destroys cross-channel alignment: "pedal released while brake rising"
+becomes unlearnable. It is salvageable by treating each channel univariately and
+voting across the 50, which suits Mantis, but that is new machinery.
+
+Second and decisively, **it fixes something measured as not broken.**
+`resampling_distortion.md` on these 50 channels: median variance retained
+**0.992–0.999**, median anti-alias delta **0.037–0.057**, and **zero** severely
+distorted channels at 30 s or 51.2 s. CAN signals are heavily oversampled relative
+to how fast a foot or an engine changes state, so eliminating resampling would
+recover on the order of 1% of variance.
+
+And it is not the cause of what *is* weak. Frozen Mantis reaching 10.6% against
+classical's 33.3% was tested against dimensionality (the PCA sweep found accuracy
+still rising as reduction approached nothing) and against leakage (η² driver beats
+phase 3–4×). Neither explains it; the representation does.
+
+### One embedding per driver from the whole trip
+
+**The idea:** feed each driver's entire training portion as a single series and get
+one point per driver, then test against it.
+
+**Why not — it already exists, twice.** Nearest-centroid averages each driver's
+training-window embeddings into exactly one point: that *is* the prototype. And
+trip-level identification is the `pooled` metric, which has all of a driver's test
+windows vote once — **52.2%** with HistGradientBoosting at 30 s, against 33.3% for
+single-window top-1.
+
+**And the mechanism would be far worse.** A mean drive is ~46.5 min, so 70% is
+~1,953 s. Resampling that to 512 points gives **0.26 Hz — one point per 3.81
+seconds**, 16× coarser than the current 4.27 Hz at 120 s. Every pedal input, shift
+and braking event is erased; what survives is the macro shape of the drive, which on
+a fixed 20-mile route is route geometry shared by all 46 drivers — the leakage
+direction, not the signal direction. The sample size also collapses to **46 training
+and 46 test points**, one per driver, with no within-class variance and nothing to
+calibrate a threshold against.
+
+### What carries forward
+
+The instinct was right about the question: **trip-level identification is the real
+deployment question**, not window-level. A fleet operator asks who drove the truck
+today, not who drove these two minutes. So `pooled` (52.2%) is the number to lead
+with and top-1 (33.3%) the supporting detail — a framing decision this exchange
+produced at no cost.
 
 ---
 
