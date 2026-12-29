@@ -1,0 +1,38 @@
+{
+  "stage": "verify_column_uniformity",
+  "description": "Assert every processed driver file has an identical column schema",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.qc.verify_column_uniformity"
+  ],
+  "started_utc": "2026-10-21T00:41:49.037001+00:00",
+  "duration_s": 0.61,
+  "git_commit": "c794267b655fb38128e02befb922b367f2d19715",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "341d56326d18debed268bc09c00f1e795b297b2546ebacd28964c642f3badc8a",
+  "params": {},
+  "inputs": [
+    {
+      "path": "data/processed_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "b4bee0bec0e1ee7b920e57a0125d53cb26267a564197f5d5838ebe43186aaf6f",
+      "n_files": 49,
+      "size_bytes": 7110112158
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/column_uniformity.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "506692a028bc0c162a80e1557052ccb9b60b184cc2504a4961794fdc1d410438",
+      "n_files": null,
+      "size_bytes": 3598
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

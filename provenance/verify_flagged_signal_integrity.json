@@ -1,0 +1,38 @@
+{
+  "stage": "verify_flagged_signal_integrity",
+  "description": "Presence patterns behind the sampling-rate flags (SPN 3030 / 5052 / 2979)",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "QC.verify_flagged_signal_integrity"
+  ],
+  "started_utc": "2026-10-21T00:25:59.122494+00:00",
+  "duration_s": 34.34,
+  "git_commit": "c794267b655fb38128e02befb922b367f2d19715",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "a0fa3a591cd3de186cdf8ca3759c69dc8795075390aff3846b5e995e10672c4a",
+  "params": {},
+  "inputs": [
+    {
+      "path": "data/processed_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "b4bee0bec0e1ee7b920e57a0125d53cb26267a564197f5d5838ebe43186aaf6f",
+      "n_files": 49,
+      "size_bytes": 7110112158
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/flagged_signal_integrity.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "4ffc13c9e744f2d3a21f12f0b499e11c5b5c6199230f57d33be6f9cdcdd2b155",
+      "n_files": null,
+      "size_bytes": 998
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

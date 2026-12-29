@@ -1,0 +1,96 @@
+{
+  "stage": "build_processed_data",
+  "description": "Raw driver CSVs \u2192 processed: keep CAN + SparkFun, drop VBOX/Empatica, drop EXCLUDE_SPNS",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.data.build_processed_data"
+  ],
+  "started_utc": "2026-10-12T17:59:47.831230+00:00",
+  "duration_s": 1165.35,
+  "git_commit": "acca948261c677c8df641ceba3c45d93d49fa05e",
+  "git_branch": "final",
+  "git_dirty": true,
+  "code_fingerprint": "b290cf05e780f43823afb0f1a5d37e8dc0f8ed9c78c75bd8e6378d0af60b36df",
+  "params": {
+    "exclude_drivers": [
+      "G1S04",
+      "G1S10",
+      "G1S11",
+      "G1S12"
+    ],
+    "exclude_spns": [
+      96,
+      105,
+      108,
+      110,
+      168,
+      171,
+      177,
+      182,
+      185,
+      235,
+      236,
+      244,
+      245,
+      247,
+      249,
+      250,
+      412,
+      518,
+      898,
+      918,
+      975,
+      986,
+      1029,
+      1136,
+      1172,
+      1761,
+      3031,
+      3241,
+      3242,
+      3246,
+      3544,
+      3721,
+      4191,
+      4206,
+      4207,
+      4360,
+      4363,
+      4765,
+      5466,
+      5862
+    ],
+    "n_exclude_spns": 40
+  },
+  "inputs": [
+    {
+      "path": "data/raw_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "bcd05988e3131bb6ae6f6980b1972a136912a428207aef74dc08ade10b52cc13",
+      "n_files": 50,
+      "size_bytes": 18366567809
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/processed_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "b4bee0bec0e1ee7b920e57a0125d53cb26267a564197f5d5838ebe43186aaf6f",
+      "n_files": 49,
+      "size_bytes": 7110112158
+    },
+    {
+      "path": "outputs/reports/column_sampling_rates.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "ddf391c66213ac7e958b5309f2f92aa7423038648cf48504a14c204effbe6c6f",
+      "n_files": null,
+      "size_bytes": 9213
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

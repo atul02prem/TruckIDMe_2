@@ -1,0 +1,38 @@
+{
+  "stage": "verify_excluded_driver_clocks",
+  "description": "Proves the G1S10-12 corruption is confined to canloggerTime (their CAN data is intact)",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "QC.verify_excluded_driver_clocks"
+  ],
+  "started_utc": "2026-10-21T00:05:04.285280+00:00",
+  "duration_s": 16.8,
+  "git_commit": "32652c34faed95f30e4f69a5a7e125385d0b4bb3",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "6484458b08063974a3e61e4dcd078fb839780e415fea562c6b71779e553f48ce",
+  "params": {},
+  "inputs": [
+    {
+      "path": "data/raw_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "bcd05988e3131bb6ae6f6980b1972a136912a428207aef74dc08ade10b52cc13",
+      "n_files": 50,
+      "size_bytes": 18366567809
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/excluded_driver_clocks.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "17e049e962d6e8be16cbd9403d41c4a5585ab77e6b74f71859b0c37788b6461c",
+      "n_files": null,
+      "size_bytes": 3090
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

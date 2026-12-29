@@ -1,0 +1,38 @@
+{
+  "stage": "verify_canlogger_bridge",
+  "description": "Check gpsTime \u2194 canloggerTime offset is stable for every driver",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "QC.verify_canlogger_bridge"
+  ],
+  "started_utc": "2026-10-20T23:55:58.532478+00:00",
+  "duration_s": 157.92,
+  "git_commit": "32652c34faed95f30e4f69a5a7e125385d0b4bb3",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "bc440f0c7121bf323867fe27134750451edd0c83b910e2ffdf68827cb63760e4",
+  "params": {},
+  "inputs": [
+    {
+      "path": "data/processed_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "b4bee0bec0e1ee7b920e57a0125d53cb26267a564197f5d5838ebe43186aaf6f",
+      "n_files": 49,
+      "size_bytes": 7110112158
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/canlogger_bridge_report.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "909e4da17f4afc7ee1291b5a1178d33a183b2ddbbfc9a6fd1dd499e1d45f7fe2",
+      "n_files": null,
+      "size_bytes": 8203
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

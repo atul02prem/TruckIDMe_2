@@ -1,0 +1,46 @@
+{
+  "stage": "ablate_channels",
+  "description": "Sensitivity of the headline to the watch-listed channels and to a behaviour-only subset",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.ablate_channels"
+  ],
+  "started_utc": "2026-10-11T18:18:03.957484+00:00",
+  "duration_s": 5.54,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "d9cecb7577671e58be9497ce22543ce28211d97e376a192191c02bd49b9b133d",
+  "params": {
+    "watch_spns": [
+      2978,
+      515,
+      3251,
+      92,
+      2432
+    ]
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/window_aggregates_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "1e17ac6aad2f0ee65800bb18c0c412cd95bec93f3d2d2dec2212439feb2d44e4",
+      "n_files": null,
+      "size_bytes": 1443637
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/channel_ablation.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "a1ee1d832ededa8b32ef311f3b23143beb507cd1a247fb09abb3024ca280c742",
+      "n_files": null,
+      "size_bytes": 970
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

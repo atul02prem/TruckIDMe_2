@@ -1,0 +1,59 @@
+{
+  "stage": "embedding_separability",
+  "description": "RQ1: closed-set separability of frozen embeddings + eta^2 leakage diagnostic + t-SNE",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.embedding_separability"
+  ],
+  "started_utc": "2026-10-11T18:31:47.850780+00:00",
+  "duration_s": 5.24,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "5dd8c07abfdc958ce0392a9d47ed5cc0e9820d3dc860ebfe7e244c3951121a94",
+  "params": {
+    "train_end": 0.7,
+    "test_start": 0.75,
+    "phase_bins": 5,
+    "seed": 42
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/embeddings_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "2e115de126517b544b39767005beb5ca19e6bbed7561fb3405a57aa42b6cb2a1",
+      "n_files": null,
+      "size_bytes": 51985696
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/embedding_separability.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "93a3d52e14d64ff216f1070ed3176291f7e9913cf5682f4be150508187ba4e3b",
+      "n_files": null,
+      "size_bytes": 1585
+    },
+    {
+      "path": "outputs/figures/embedding_tsne_by_driver.png",
+      "kind": "file",
+      "method": "sha256",
+      "value": "3ee799736e5095543e58e099dc7643a736c435a2aff83dcd8afba15bae2376dd",
+      "n_files": null,
+      "size_bytes": 148012
+    },
+    {
+      "path": "outputs/figures/embedding_tsne_by_trip_phase.png",
+      "kind": "file",
+      "method": "sha256",
+      "value": "75d56b27c20e94f4dd1d3d43400db56ceac29409b398d8e1ddb121713ecdcf6c",
+      "n_files": null,
+      "size_bytes": 152075
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

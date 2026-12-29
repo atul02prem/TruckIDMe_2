@@ -1,0 +1,38 @@
+{
+  "stage": "verify_clock_semantics",
+  "description": "gpsTime is satellite UTC, canloggerTime is logger-local \u2014 validate one against the other",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "QC.verify_clock_semantics"
+  ],
+  "started_utc": "2026-10-21T00:18:06.662047+00:00",
+  "duration_s": 33.05,
+  "git_commit": "32652c34faed95f30e4f69a5a7e125385d0b4bb3",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "99b56a37f553fcb6c74be4219a967c3769aa7188d6bac42a58459c94f9e44f70",
+  "params": {},
+  "inputs": [
+    {
+      "path": "data/processed_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "b4bee0bec0e1ee7b920e57a0125d53cb26267a564197f5d5838ebe43186aaf6f",
+      "n_files": 49,
+      "size_bytes": 7110112158
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/clock_semantics.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "3396e3abbd31b99ec38be3f22f2e9b73b1f2c4dc64f629ec2eaf247ae3258fa8",
+      "n_files": null,
+      "size_bytes": 7669
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

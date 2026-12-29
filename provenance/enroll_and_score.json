@@ -1,0 +1,70 @@
+{
+  "stage": "enroll_and_score",
+  "description": "RQ3: prototypes for 36 known drivers + calibrated distance rejection of 10 unknown (AUROC), both representations",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.enroll_and_score"
+  ],
+  "started_utc": "2026-10-11T18:31:53.777572+00:00",
+  "duration_s": 30.01,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "e7bb3d2c981c02bd65a91ea42e695f89c0eff71b49208211ea2de696788382b4",
+  "params": {
+    "n_known": 36,
+    "n_unknown": 10,
+    "partitions": 5,
+    "train_end": 0.7,
+    "test_start": 0.75,
+    "calibration_percentile": 95,
+    "seed": 42
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/embeddings_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "2e115de126517b544b39767005beb5ca19e6bbed7561fb3405a57aa42b6cb2a1",
+      "n_files": null,
+      "size_bytes": 51985696
+    },
+    {
+      "path": "data/interim_data/window_aggregates_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "1e17ac6aad2f0ee65800bb18c0c412cd95bec93f3d2d2dec2212439feb2d44e4",
+      "n_files": null,
+      "size_bytes": 1443637
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/open_set_results.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "7cc9ed9d24ab3916e355c472a174eb77c735cfd3fb1070a991235a6702e61c1d",
+      "n_files": null,
+      "size_bytes": 2558
+    },
+    {
+      "path": "outputs/figures/open_set_roc.png",
+      "kind": "file",
+      "method": "sha256",
+      "value": "2263bb025d56e3e60aa7a2e3adaae6491c8d2f81293004b4580b369003f6177b",
+      "n_files": null,
+      "size_bytes": 166066
+    },
+    {
+      "path": "outputs/figures/open_set_score_distributions.png",
+      "kind": "file",
+      "method": "sha256",
+      "value": "47ed0bc544fc08d95f7cbabe2ca807cbbaec97bea11813a747b0b5111f62c3b0",
+      "n_files": null,
+      "size_bytes": 78118
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

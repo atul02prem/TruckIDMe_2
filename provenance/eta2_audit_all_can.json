@@ -1,0 +1,81 @@
+{
+  "stage": "eta2_audit_all_can",
+  "description": "\u03b7\u00b2 per raw CAN signal \u2014 the model-independent leakage gate",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "QC.verify_all_can_eta2"
+  ],
+  "started_utc": "2026-10-21T00:49:09.832875+00:00",
+  "duration_s": 110.72,
+  "git_commit": "c794267b655fb38128e02befb922b367f2d19715",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "ae7f4ae6b84d3a5d730b8a9993f842f14046c4505aacb2ac73c7a9a17b8251c9",
+  "params": {
+    "exclude_spns": [
+      96,
+      105,
+      108,
+      110,
+      168,
+      171,
+      177,
+      182,
+      185,
+      235,
+      236,
+      244,
+      245,
+      247,
+      249,
+      250,
+      412,
+      518,
+      898,
+      918,
+      975,
+      986,
+      1029,
+      1136,
+      1172,
+      1761,
+      3031,
+      3241,
+      3242,
+      3246,
+      3544,
+      3721,
+      4191,
+      4206,
+      4207,
+      4360,
+      4363,
+      4765,
+      5466,
+      5862
+    ]
+  },
+  "inputs": [
+    {
+      "path": "data/raw_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "bcd05988e3131bb6ae6f6980b1972a136912a428207aef74dc08ade10b52cc13",
+      "n_files": 50,
+      "size_bytes": 18366567809
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/all_can_eta2.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "29d5935030fd143e7327c305032652f03f6d9937f5b6025831e075bcf8cd267a",
+      "n_files": null,
+      "size_bytes": 14122
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

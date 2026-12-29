@@ -1,0 +1,49 @@
+{
+  "stage": "select_encoder_config",
+  "description": "Sweep checkpoint / layer / token aggregation, selected on an inner validation split",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.select_encoder_config"
+  ],
+  "started_utc": "2026-10-11T18:29:05.914899+00:00",
+  "duration_s": 42.52,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "4acbeb9d494569bcc73bb8d7b52080fce9a0caa034c63b2a02fc640e149e06c2",
+  "params": {
+    "candidates": 8,
+    "selection": "inner-validation top-1"
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/windows_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "fe99f2ed684de749019a859716000da6035e9f45f8b33462523bd71e2da28bc5",
+      "n_files": null,
+      "size_bytes": 51229420
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/interim_data/encoder_config.json",
+      "kind": "file",
+      "method": "sha256",
+      "value": "0f4e39a03389b56b79a273cd786fd14629dffc89e40c89d538a138f9b5ae4b58",
+      "n_files": null,
+      "size_bytes": 256
+    },
+    {
+      "path": "outputs/reports/encoder_config_selection.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "cd21dc86a6820b7756249655cb4e494a8186d4e5a55d1fda210dd46c217ff74a",
+      "n_files": null,
+      "size_bytes": 1215
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

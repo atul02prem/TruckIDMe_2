@@ -1,0 +1,38 @@
+{
+  "stage": "verify_flagged_signal_eta2",
+  "description": "eta^2 on the values of the rate-flagged signals, with behavioural and leak anchors",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "QC.verify_flagged_signal_eta2"
+  ],
+  "started_utc": "2026-10-21T00:29:49.859895+00:00",
+  "duration_s": 78.98,
+  "git_commit": "c794267b655fb38128e02befb922b367f2d19715",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "bf39bf9c1d1c6fd56f0f3bdbe2833d5f281cebb071b32a01e59aeb9743ab34ff",
+  "params": {},
+  "inputs": [
+    {
+      "path": "data/raw_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "bcd05988e3131bb6ae6f6980b1972a136912a428207aef74dc08ade10b52cc13",
+      "n_files": 50,
+      "size_bytes": 18366567809
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/flagged_signal_eta2.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "ef6bd7eef8b183c591503e065ff16c2f6b8f6edd8448e123398760393dbcc478",
+      "n_files": null,
+      "size_bytes": 1358
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

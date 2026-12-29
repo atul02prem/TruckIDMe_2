@@ -1,0 +1,41 @@
+{
+  "stage": "verify_channel_eta2",
+  "description": "Leakage gate on the model's own windows: eta^2 per channel vs driver identity",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.qc.verify_channel_eta2"
+  ],
+  "started_utc": "2026-10-11T18:16:53.721689+00:00",
+  "duration_s": 0.59,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "1a6400a623b8da3619afb2f2387a3a16e909163e7da40dfb4cf14632f5354512",
+  "params": {
+    "suspect_threshold": 0.9,
+    "watch_threshold": 0.5
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/windows_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "fe99f2ed684de749019a859716000da6035e9f45f8b33462523bd71e2da28bc5",
+      "n_files": null,
+      "size_bytes": 51229420
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/channel_eta2_audit.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "f97c039ff2f9255a33d6bf2097c43fb864bc5485fabf6d640775895171c9bfac",
+      "n_files": null,
+      "size_bytes": 3906
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

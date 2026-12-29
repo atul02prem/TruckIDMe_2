@@ -1,0 +1,40 @@
+{
+  "stage": "verify_excluded_spn_boxplots",
+  "description": "Per-SPN eta^2 + boxplots for every excluded signal \u2014 the leakage gate behind EXCLUDE_SPNS",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.qc.verification_of_excluded_spn"
+  ],
+  "started_utc": "2026-10-21T00:46:16.335725+00:00",
+  "duration_s": 101.38,
+  "git_commit": "c794267b655fb38128e02befb922b367f2d19715",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "c30da7555894f95620e173c9f2fb3155d8ae0af0d570fb268237f6e89e2678f8",
+  "params": {
+    "n_exclude_spns": 40
+  },
+  "inputs": [
+    {
+      "path": "data/raw_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "bcd05988e3131bb6ae6f6980b1972a136912a428207aef74dc08ade10b52cc13",
+      "n_files": 50,
+      "size_bytes": 18366567809
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/excluded_spn_verification.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "55380579b56d6e82e4d159aef1aa2b5b92c48f72e43254a8904de4435972271c",
+      "n_files": null,
+      "size_bytes": 4673
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

@@ -1,0 +1,52 @@
+{
+  "stage": "build_windows",
+  "description": "Audited signals \u2192 (window, timestep, channel) tensor for the encoder",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.features.build_windows"
+  ],
+  "started_utc": "2026-10-11T18:12:21.167497+00:00",
+  "duration_s": 94.93,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "1b0e7ab2f49a0b8248382a67c0dba986f522417091fc95090d3befa2469ee24e",
+  "params": {
+    "window_seconds": 120,
+    "resize_steps": 512,
+    "n_channels": 62,
+    "channel_set": "audited",
+    "min_samples_per_window": 10
+  },
+  "inputs": [
+    {
+      "path": "data/processed_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "4b4932025dcdc09de6135425565990d3ff2b39b994564a27551274a24e7d9839",
+      "n_files": 50,
+      "size_bytes": 7119386729
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/interim_data/windows_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "fe99f2ed684de749019a859716000da6035e9f45f8b33462523bd71e2da28bc5",
+      "n_files": null,
+      "size_bytes": 51229420
+    },
+    {
+      "path": "outputs/reports/windows_build.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "dbce1981cd3a60d1908a46b46f14b7477bd5ccfd3d249f2127d726517d5fb6a7",
+      "n_files": null,
+      "size_bytes": 1433
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

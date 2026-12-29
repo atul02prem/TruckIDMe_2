@@ -1,0 +1,42 @@
+{
+  "stage": "classify_signals",
+  "description": "Classify each signal (continuous / quantised / discrete / binary / constant) to decide which statistic and aggregation are valid",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.qc.classify_signals"
+  ],
+  "started_utc": "2026-11-07T19:58:22.728103+00:00",
+  "duration_s": 153.12,
+  "git_commit": "1dc77e5b099291747ad97b026fbe62f58070ab44",
+  "git_branch": "review",
+  "git_dirty": true,
+  "code_fingerprint": "038dcad57afa965015eb6c568ece916d80fa9bcc234eebe44ec0cb41fa24714c",
+  "params": {
+    "state_max": 16,
+    "lattice_cv": 0.05,
+    "drivers_pooled": 8
+  },
+  "inputs": [
+    {
+      "path": "data/raw_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "bcd05988e3131bb6ae6f6980b1972a136912a428207aef74dc08ade10b52cc13",
+      "n_files": 50,
+      "size_bytes": 18366567809
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/signal_classification.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "5da01b98439cad78674a45aec91c4f7cb711bb4972c35e68cb84c5c4fdffb341",
+      "n_files": null,
+      "size_bytes": 17986
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

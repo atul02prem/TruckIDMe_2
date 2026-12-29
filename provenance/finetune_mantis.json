@@ -1,0 +1,52 @@
+{
+  "stage": "finetune_mantis",
+  "description": "RQ2 core: one architecture, three regimes (scratch / frozen+head / full fine-tune)",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.finetune_mantis"
+  ],
+  "started_utc": "2026-10-11T18:43:56.515003+00:00",
+  "duration_s": 550.28,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "1b2588d6feead868db98f9322b72504cd1bb57ac77fe5723a506fed2ab8452da",
+  "params": {
+    "arms": [
+      "scratch",
+      "head",
+      "full"
+    ],
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "adapter_channels": null,
+    "checkpoint": "paris-noah/Mantis-8M",
+    "layer": 2,
+    "output_token": "cls_token",
+    "seed": 42
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/windows_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "fe99f2ed684de749019a859716000da6035e9f45f8b33462523bd71e2da28bc5",
+      "n_files": null,
+      "size_bytes": 51229420
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/finetune_results.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "0f5dcab63206b63a4c49c38f6ea583d5bad5636dfcdbfb7942da6e4bdc7f9319",
+      "n_files": null,
+      "size_bytes": 1592
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

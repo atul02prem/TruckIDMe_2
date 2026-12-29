@@ -1,0 +1,58 @@
+{
+  "stage": "build_feature_matrix",
+  "description": "[RETROFITTED] Per (driver, sector): 9 aggregates per CAN signal",
+  "command": [
+    "python",
+    "-m",
+    "src.features.build_feature_matrix"
+  ],
+  "started_utc": "2026-10-11T17:35:34.640196+00:00",
+  "duration_s": 0.0,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "6d1bd7525f0a4d8d244d9bdfe8540e6da6eb548c35afa5ddd1e470aa427285e2",
+  "params": {
+    "aggregates": [
+      "mean",
+      "median",
+      "std",
+      "min",
+      "max",
+      "p10",
+      "p90",
+      "dmean",
+      "dstd"
+    ]
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "a91388aa8ebcb5ee86714e7b65b0c779d0cb832bd66973c587ed3cd02925c91b",
+      "n_files": 46,
+      "size_bytes": 1478241080
+    },
+    {
+      "path": "provenance/stamps/master_timeline.json",
+      "kind": "file",
+      "method": "sha256",
+      "value": "8e1712db04179f771f20744af9a3fa7822c075fc9d0b6267e08535af54066ea5",
+      "n_files": null,
+      "size_bytes": 251
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/processed_data/feature_matrix.csv",
+      "kind": "file",
+      "method": "sha256",
+      "value": "8cb8ee17a155e6444821fa4cb04d48c12306d61a6762e56447f541bc0a1a396c",
+      "n_files": null,
+      "size_bytes": 9274571
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": true
+}

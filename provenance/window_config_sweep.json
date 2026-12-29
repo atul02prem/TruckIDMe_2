@@ -1,0 +1,50 @@
+{
+  "stage": "window_config_sweep",
+  "description": "Sweep window length x channel count with a Random Forest probe (inner validation)",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.window_config_sweep"
+  ],
+  "started_utc": "2026-10-11T19:03:13.509782+00:00",
+  "duration_s": 410.69,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "582151547c25c2710018df1303cca8b33ee5bd9ff7307bd692fbfe3ffee9035c",
+  "params": {
+    "window_lengths": [
+      51,
+      120,
+      180
+    ],
+    "channel_sets": [
+      "8 behavioural",
+      "62 audited"
+    ],
+    "n_estimators": 300,
+    "seed": 42
+  },
+  "inputs": [
+    {
+      "path": "data/processed_data",
+      "kind": "dir",
+      "method": "dir-listing",
+      "value": "4b4932025dcdc09de6135425565990d3ff2b39b994564a27551274a24e7d9839",
+      "n_files": 50,
+      "size_bytes": 7119386729
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/reports/window_config_sweep.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "434cfeb059a75d08251bc73abace796f9059912e2702d858305d420eb26ab342",
+      "n_files": null,
+      "size_bytes": 1170
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

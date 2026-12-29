@@ -1,0 +1,52 @@
+{
+  "stage": "embed_mantis",
+  "description": "Frozen Mantis encoder \u2192 per-window embeddings (8 channels x 256 dims)",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.embed_mantis"
+  ],
+  "started_utc": "2026-10-11T18:31:37.693294+00:00",
+  "duration_s": 9.51,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "b8d39a7f0ec719a15e4a6a11eb83d6a99924c1d214f51f586405266286b66e39",
+  "params": {
+    "checkpoint": "paris-noah/Mantis-8M",
+    "layer": 2,
+    "output_token": "cls_token",
+    "frozen": true,
+    "batch_size": 256
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/windows_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "fe99f2ed684de749019a859716000da6035e9f45f8b33462523bd71e2da28bc5",
+      "n_files": null,
+      "size_bytes": 51229420
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/interim_data/embeddings_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "2e115de126517b544b39767005beb5ca19e6bbed7561fb3405a57aa42b6cb2a1",
+      "n_files": null,
+      "size_bytes": 51985696
+    },
+    {
+      "path": "outputs/reports/embeddings_build.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "1e27a491525c1449d866cfa92cc04ac1f88ed262aa27c349af79b414cfc3388a",
+      "n_files": null,
+      "size_bytes": 520
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}

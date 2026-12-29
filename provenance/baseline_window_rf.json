@@ -1,0 +1,52 @@
+{
+  "stage": "baseline_window_rf",
+  "description": "RQ2: nine expert aggregates per channel + Random Forest on the identical windows and split",
+  "command": [
+    "/home/ap9107/anaconda3/envs/truckidme/bin/python",
+    "-m",
+    "src.models.baseline_window_rf"
+  ],
+  "started_utc": "2026-10-11T18:29:01.653113+00:00",
+  "duration_s": 3.89,
+  "git_commit": "0041e9e57668febf225f1b3b125e4fce389d339b",
+  "git_branch": "mvp",
+  "git_dirty": true,
+  "code_fingerprint": "f5e2c53a16e9a462a1f4e8a8e5ff11ac55f6534b1666916a76234698c18bc511",
+  "params": {
+    "aggregates": 9,
+    "n_estimators": 500,
+    "seed": 42,
+    "train_end": 0.7,
+    "test_start": 0.75
+  },
+  "inputs": [
+    {
+      "path": "data/interim_data/windows_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "fe99f2ed684de749019a859716000da6035e9f45f8b33462523bd71e2da28bc5",
+      "n_files": null,
+      "size_bytes": 51229420
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/interim_data/window_aggregates_120s.npz",
+      "kind": "file",
+      "method": "sha256",
+      "value": "1e17ac6aad2f0ee65800bb18c0c412cd95bec93f3d2d2dec2212439feb2d44e4",
+      "n_files": null,
+      "size_bytes": 1443637
+    },
+    {
+      "path": "outputs/reports/baseline_window_rf.md",
+      "kind": "file",
+      "method": "sha256",
+      "value": "9045eadbdbb7763224e7e36f2f0b9aad3491d506f49dc45f3541ee1b31468324",
+      "n_files": null,
+      "size_bytes": 994
+    }
+  ],
+  "exit_code": 0,
+  "retrofitted": false
+}
